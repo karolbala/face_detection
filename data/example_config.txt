@@ -1,0 +1,24 @@
+# Example configuration for face_detection (format: key = value, '#' = comment)
+# Usage:  ./build/face_detection --config data/example_config.txt
+# Any option given on the command line overrides the value from this file.
+
+# Video file to analyse (path relative to the directory you run the program from)
+input = data/sample_video.mp4
+
+# Neural network: yunet (OpenCV >= 4.8) or ssd (OpenCV 4.x)
+model = yunet
+
+# Minimum confidence value (0.0 - 1.0) for a detection to be accepted
+threshold = 0.6
+
+# Text file with every confidence value received
+log = confidence_log.txt
+
+# Optional: save the annotated video as well (leave empty to disable)
+output = result.avi
+
+# Show the OpenCV window
+display = true
+
+# Start the video again when it ends
+loop = false

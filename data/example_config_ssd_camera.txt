@@ -1,0 +1,8 @@
+# Example: live camera, SSD ResNet-10 network, lower threshold
+# Usage:  ./build/face_detection --config data/example_config_ssd_camera.txt
+
+camera = 0
+model = ssd
+threshold = 0.5
+log = camera_confidence_log.txt
+display = true
