@@ -1,0 +1,28 @@
+# Build output
+build/
+cmake-build-*/
+out/
+.vs/
+.vscode/
+.idea/
+CMakeUserPresets.json
+
+# Downloaded neural network models (fetched by CMake / scripts)
+models/*
+!models/.gitkeep
+
+# Program output
+confidence_log.txt
+*_confidence_log.txt
+result.avi
+
+# Local test videos (too large / copyrighted) - only sample_video.mp4 is committed
+data/*.mp4
+data/*.mkv
+data/*.avi
+!data/sample_video.mp4
+!data/wynik_detekcji.mp4
+
+# Raw program output videos in the project root
+/*.mp4
+/*.avi
